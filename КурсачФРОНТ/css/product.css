@@ -1,0 +1,44 @@
+/* Сетка товара */
+.product-detail { 
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 2rem; 
+  align-items: start;
+  padding: 2rem 0;
+}
+
+.product-detail__image { 
+  width: 100%; 
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  object-fit: cover;
+}
+
+.product-detail__info h1 {
+  margin-bottom: 1rem;
+  color: var(--color-primary);
+}
+
+.product-detail__info p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.price--large {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--color-primary);
+  margin: 1.5rem 0;
+}
+
+.text-large {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+
+@media (max-width: 768px) { 
+  .product-detail { 
+    grid-template-columns: 1fr; 
+  } 
+}

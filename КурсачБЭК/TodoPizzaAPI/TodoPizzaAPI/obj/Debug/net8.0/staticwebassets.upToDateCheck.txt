@@ -1,0 +1,16 @@
+wwwroot\images\pizzas\margarita.jpg
+wwwroot\images\pizzas\pepperoni.jpg
+wwwroot\images\pizzas\four-cheese.jpg
+wwwroot\images\drinks\cola.jpg
+wwwroot\images\drinks\fanta.jpg
+wwwroot\images\drinks\mors.jpg
+wwwroot\images\pizzas\hawaiian.jpg
+wwwroot\images\pizzas\bbq.jpg
+wwwroot\images\pizzas\chorizo.jpg
+wwwroot\images\pizzas\mushroom.jpg
+wwwroot\images\pizzas\meat.jpg
+wwwroot\images\drinks\sprite.jpg
+wwwroot\images\drinks\water.jpg
+wwwroot\images\drinks\tea-peach.jpg
+wwwroot\images\drinks\energy.jpg
+wwwroot\images\drinks\lemonade.jpg
